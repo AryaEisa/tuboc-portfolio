@@ -1,43 +1,94 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+
+    <!-- Icons -->
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+
+    <!-- Primary SEO -->
+    <title>TUBOC - Platsen där idéer möter kompetens</title>
     <meta
       name="description"
-      content="Web site created using create-react-app"
+      content="Bygg team, hitta talang och väx din startup med TUBOC. Kvalitetsgranskade profiler, säkra avtal och stöd hela vägen."
     />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://tuboc.se/" />
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TUBOC" />
+    <meta property="og:url" content="https://tuboc.se/" />
+    <meta property="og:title" content="TUBOC - Platsen där idéer möter kompetens" />
+    <meta
+      property="og:description"
+      content="Bygg team, hitta talang och väx din startup med TUBOC. Kvalitetsgranskade profiler, säkra avtal och stöd hela vägen."
+    />
+
+    <!-- OG image (lägg filen i /public/og-image.jpg så den hamnar på https://tuboc.se/og-image.jpg) -->
+    <meta property="og:image" content="https://tuboc.se/og-image.jpg?v=1" />
+    <meta property="og:image:secure_url" content="https://tuboc.se/og-image.jpg?v=1" />
+    <meta property="og:image:type" content="image/jpeg" />
+
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TUBOC - Platsen där idéer möter kompetens" />
+    <meta
+      name="twitter:description"
+      content="Bygg team, hitta talang och väx din startup med TUBOC. Kvalitetsgranskade profiler, säkra avtal och stöd hela vägen."
+    />
+    <meta name="twitter:image" content="https://tuboc.se/og-image.jpg?v=1" />
+    <meta name="twitter:image:alt" content="TUBOC – Platsen där idéer möter kompetens" />
+
+    <!-- Manifest -->
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
+    <!-- JSON-LD: Organization -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "TUBOC",
+        "url": "https://tuboc.se/",
+        "logo": "https://tuboc.se/logo192.png",
+        "sameAs": ["https://www.linkedin.com/company/tuboc-se/"]
+      }
+    </script>
+
+    <!-- JSON-LD: Website -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "url": "https://tuboc.se/",
+        "name": "TUBOC"
+      }
+    </script>
+
+    <!-- JSON-LD: SoftwareApplication / SaaS -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "TUBOC",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://tuboc.se/",
+        "description": "Plattform för matchning av kompetens, team och startups med avtal och stöd.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK" }
+      }
+    </script>
   </head>
+
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>Du behöver aktivera JavaScript för att köra denna app.</noscript>
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
   </body>
 </html>

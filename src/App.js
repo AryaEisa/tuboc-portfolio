@@ -1,24 +1,47 @@
-import logo from './logo.svg';
-import './App.css';
+import { useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import Header from './components/header.js';
+import Home from './components/Home.js';
+import AboutUs from './components/AbourUS.js';
+import FAQ from './components/FAQ.js';
+import ApplyPartner from './components/ApplyPartner.js';
+import OurService from './components/OurService.js';
+import Contact from './components/Contact.js';
+import ProgressNav from './components/ProgressNav.js';
+import Footer from './components/Footer.js';
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  }, [pathname]);
+
+  return null;
+}
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+      <ScrollToTop />
+      <div className="App">
+        <header className="App-header">
+          <Header />
+        </header>
+        <main>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/om-oss" element={<AboutUs />} />
+            <Route path="/faq" element={<FAQ />} />
+            <Route path="/ansok" element={<ApplyPartner />} />
+            <Route path="/var-tjanst" element={<OurService />} />
+            <Route path="/kontakt" element={<Contact />} />
+          </Routes>
+        </main>
+        <Footer />
+        <ProgressNav />
+      </div>
+    </Router>
   );
 }
 

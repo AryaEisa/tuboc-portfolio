@@ -195,7 +195,7 @@ function Home() {
           </div>
         )}
         <div className="intro-actions">
-              <a className="btn btn-primary" href="mailto:hello@tuboc.se">Boka demo</a>
+     
               <button
                 type="button"
                 className="btn btn-secondary"

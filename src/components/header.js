@@ -8,7 +8,7 @@ const links = [
     { label: 'Om oss', href: '/om-oss', isRoute: true },
     { label: 'FAQ', href: '/faq', isRoute: true },
     { label: 'Vår tjänst', href: '/var-tjanst', isRoute: true },
-    { label: 'Kontakt', href: '/kontakt', isRoute: true },
+  
 ];
 
 function Header() {

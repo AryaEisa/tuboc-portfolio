@@ -54,15 +54,15 @@ export default function Footer() {
           <div className="footer-col footer-col--social">
             <p className="footer-heading">Följ oss</p>
             <div className="footer-social-links">
-              <button type="button" className="social-icon-btn is-disabled" aria-label="TikTok (kommer snart)" disabled>
+              <a href="https://www.tiktok.com/@tuboc.se" target="_blank" rel="noreferrer" className="social-icon-btn" aria-label="TikTok">
                 <img src={tiktokIcon} alt="TikTok" className="social-icon-img" />
-              </button>
+              </a>
               <a href="https://www.linkedin.com/company/tuboc-se/" target="_blank" rel="noreferrer" className="social-icon-btn" aria-label="LinkedIn">
                 <img src={linkedinIcon} alt="LinkedIn" className="social-icon-img" />
               </a>
-              <button type="button" className="social-icon-btn is-disabled" aria-label="Instagram (kommer snart)" disabled>
+              <a href="https://www.instagram.com/tuboc.se/" target="_blank" rel="noreferrer" className="social-icon-btn" aria-label="Instagram">
                 <img src={instagramIcon} alt="Instagram" className="social-icon-img" />
-              </button>
+              </a>
             </div>
           </div>
 

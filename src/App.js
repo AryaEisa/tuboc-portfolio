@@ -9,6 +9,7 @@ import OurService from './components/OurService.js';
 import Contact from './components/Contact.js';
 import ProgressNav from './components/ProgressNav.js';
 import Footer from './components/Footer.js';
+import SeoHead from './components/SeoHead.js';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -24,6 +25,7 @@ function App() {
   return (
     <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       <ScrollToTop />
+      <SeoHead />
       <div className="App">
         <header className="App-header">
           <Header />

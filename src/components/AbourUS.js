@@ -14,7 +14,7 @@ const team = [
     img: Arya,
     bio: "Driver produktvisionen och bygger upplevelsen i gränssnittet - från idé till fungerande plattform.",
     links: {
-      linkedin: "https://linkedin.com/in/arya-eisa",
+      linkedin: "https://www.linkedin.com/in/hosseinghzadeh/",
       portfolio: "https://aryaeisa.com",
     },
   },
@@ -35,7 +35,7 @@ const team = [
     bio: "Bygger stabil backend och smarta integrationer - med fokus på kvalitet, säkerhet och prestanda.",
     links: {
       linkedin: "https://linkedin.com/in/hossein-ghadirzadeh/",
-      portfolio: "https://github.com/hossein-ghadirzadeh",
+      portfolio: "https://github.com/hosseinghzadeh",
     },
   },
   {
